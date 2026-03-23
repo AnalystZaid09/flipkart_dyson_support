@@ -96,7 +96,7 @@ if sales_file and pm_file and support_file_upload:
 
     # FSN Pivot
     pivot_fsn = (
-        sales_report.pivot_table(index="FSN", values="Item Quantity", aggfunc="sum")
+        NetSale.pivot_table(index="FSN", values="Item Quantity", aggfunc="sum")
         .sort_values(by="Item Quantity", ascending=False)
         .reset_index()
     )
